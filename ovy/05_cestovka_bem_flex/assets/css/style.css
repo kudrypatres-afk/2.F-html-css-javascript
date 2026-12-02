@@ -1,79 +1,165 @@
+/* ==================== IMPORT FONTOV ==================== */
+ 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
  
+/* ==================== CSS PREMENNÉ ==================== */
+
 :root {
   /* Farby */
-    --primarna: #2563eb;
-    --primarna-tmava: #1e40af;
-    --akcent: #f97316;
-    --text-tmavy: #1f2937;
-    --text-stredny: #6b7280;
-    --pozadie-biela: #ffffff;
-    --pozadie-svetla: #f9fafb;
- 
-    --font-nadpisy: "Montserrat", sans-serif;
-    --font-body: "Open Sans", sans-serif;
- 
-    --medzera-s: 1rem;
-    --medzera-m: 1.5rem;
-    --medzera-l: 2rem;
-    --medzera-x: 3rem;
+  --primarna: #2563eb;
+  --primarna-tmava: #1e40af;
+  --akcent: #f97316;
+  --text-tmavy: #1f2937;
+  --text-stredny: #6b7280;
+  --pozadie-biela: #ffffff;
+  --pozadie-svetla: #f9fafb;
+
+
+  --font-nadpisy: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+
+  --medzera-s: 1rem;
+  --medzera-m: 1.5rem;
+  --medzera-l: 2rem;
+  --medzera-x: 3rem;
 }
- 
-body {
-    font-family: var(--font-body);
-    font-size: 1rem;
-    background-color: var(--pozadie-biela);
-    color: var(--text-tmavy);
+
+body{
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background-color: var(--pozadie-biela);
+  color: var(--text-tmavy);
 }
-ul {
-    list-style: none;
-    padding: 0px;
-    margin: 0px;
+
+ul{
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
- 
-a {
-    text-decoration: none;
-    color: inherit;
+
+a{
+  text-decoration: none;
+  color: inherit;
 }
- 
-h1,h2,h3 {
-    font-family: var(--font-nadpisy);
-    margin: 0;
+
+h1,h2,h3{
+  font-family: var(--font-nadpisy);
+  margin: 0;
 }
- 
-.hlavicka {
-    background-color: var(--primarna);
-    color: var(--pozadie-svetla);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-    padding: var(--medzera-s);
+
+.kontajner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--medzera-s);
 }
- 
-.navigacia_polozka {
-    font-weight: 700;
-    padding: 0.5rem var(--medzera-m);
-    border-radius: 4px;
-    transition: background-color 0.3s;
+
+/* ==================== HLAVIČKA ==================== */
+
+.hlavicka{
+  background-color: var(--primarna);
+  color: var(--pozadie-svetla);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: var(--medzera-m) 0;
 }
- 
-.navigacia_zoznam {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--medzera-s);
+
+/* ==================== NAVIGÁCIA ==================== */
+
+.navigacia{
+  margin: var(--medzera-m);
 }
- 
-.navigacia {
-    margin: var(--medzera-s);
+
+.navigacia__zoznam{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--medzera-m);
 }
- 
-.navigacia_polozka:hover {
-    background-color: var(--primarna-tmava);
+
+.navigacia__odkaz{
+  font-weight: 600;
+  padding: .5rem var(--medzera-m);
+  border-radius: 4px;
+  transition: background-color 0.3s;
 }
- 
+
+.navigacia__odkaz:hover{
+  background-color: var(--primarna-tmava);
+
+}
+/*=========================HERO SEKCIA
+=========================*/
+
 .hero{
-    background: linear-gradient(135deg, var(--primarna), var(--primarna-tmava)
-    );
+  background: linear-gradient(135deg, var(--primarna), var(--primarna-tmava)) ;
+  text-align: center;
+  color: var(--pozadie-biela);
+  padding: var(--medzera-x) 0;
 }
+
+.hero__nadpis{
+  font-size: 2rem;
+  margin-bottom: var(--medzera-m);
+}
+
+.hero__odstavec{
+  font-size: 1.125rem;
+  margin-bottom: var(--medzera-l);
+}
+
+.tlacidlo{
+  background-color: var(--akcent);
+  padding: .75rem var(--medzera-m);
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.tlacidlo:hover{
+  background-color: #ea580c;
+
+}
+
+
+/*=========================HERO VYHODY
+=========================*/
+
+.sekcia{
+  background-color: var(--pozadie-svetla);
+  padding: var(--medzera-x) 0;
+}
+
+.sekcia__nadpis{
+  text-align: center;
+  padding-bottom: var(--medzera-x);
+}
+
+
+.vyhody{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--medzera-m);
+}
+
+.vyhoda{
+  background-color: var(--pozadie-biela)  ;
+  padding: var(--medzera-m);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.vyhoda:hover{
+  transform: translateY(-4px);
+}
+
+.vyhoda__nazov{
+  color: var(--primarna);
+font-size: 1.25rem;
+}
+
+.vyhoda__text{
+  color: var(--text-stredny);
+}
+ 
