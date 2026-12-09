@@ -200,6 +200,9 @@ a {
 }
 
 .header {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .nav__list {
