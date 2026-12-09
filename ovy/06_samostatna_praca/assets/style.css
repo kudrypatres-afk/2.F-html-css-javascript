@@ -217,13 +217,18 @@ flex-direction: column;
 }
 
 .main {
-  
+display: grid;
+grid-template-columns: 1fr;
 }
 
 .hero {
+  grid-column: span 2;
 }
 
 .cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
 }
 
 .card {
@@ -236,6 +241,9 @@ flex-direction: column;
 }
 
 .footer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 
 .footer__list {
@@ -251,7 +259,20 @@ flex-direction: column;
       flex-direction: row;
       gap: 24px;
     }
+    .cards{
+      grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    .footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
 }
 
 @media (min-width: 1000px) {
+  .cards{
+    grid-template-columns: 1fr 1fr 1fr;
+      gap: 15px;
+  }
 }
