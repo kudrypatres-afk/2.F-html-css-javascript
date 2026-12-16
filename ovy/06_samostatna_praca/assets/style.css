@@ -221,9 +221,7 @@ display: grid;
 grid-template-columns: 1fr;
 }
 
-.hero {
-  grid-column: span 2;
-}
+
 
 .cards {
   display: grid;
@@ -238,6 +236,8 @@ grid-template-columns: 1fr;
 }
 
 .sidebar__list {
+  display: flex;
+  flex-direction: column;
 }
 
 .footer {
@@ -275,4 +275,8 @@ grid-template-columns: 1fr;
     grid-template-columns: 1fr 1fr 1fr;
       gap: 15px;
   }
+  
+.hero {
+  grid-column: span 2;
+}
 }

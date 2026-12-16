@@ -1,0 +1,212 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Hanken Grotesk', sans-serif;
+  background-color: #ffffff;
+  color: #303b59;
+}
+
+/* Vycentrovanie karty na stred obrazovky */
+.obal {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Hlavná karta rozdelená na 2 stĺpce pomocou Grid */
+.karta {
+  width: 100%;
+  max-width: 736px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #ffffff;
+  border-radius: 32px;
+  box-shadow: 0 20px 40px rgba(48, 59, 89, 0.12);
+  overflow: hidden;
+}
+
+/* --- ĽAVÁ STRANA --- */
+.lava-cast {
+  background: linear-gradient(180deg, #7857ff 0%, #2e2be9 100%);
+  color: #ffffff;
+  padding: 38px 50px 46px;
+  border-radius: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.podnadpis {
+  font-size: 24px;
+  font-weight: 700;
+  color: #cac9ff;
+}
+
+.kruh {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #4e21ca 0%, rgba(36, 33, 202, 0) 100%);
+  margin: 35px 0 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.velke-skore {
+  font-size: 72px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.male-skore {
+  font-size: 18px;
+  font-weight: 700;
+  color: rgba(202, 201, 255, 0.6);
+  margin-top: 8px;
+}
+
+.hodnotenie {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.popis {
+  font-size: 18px;
+  color: #cac9ff;
+  line-height: 1.4;
+}
+
+/* --- PRAVÁ STRANA --- */
+.prava-cast {
+  padding: 38px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.nadpis-prehladu {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.zoznam-poloziek {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.polozka {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+.polozka-lavo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+}
+
+.ikona {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.skore-polozky {
+  color: rgba(48, 59, 89, 0.5);
+  font-weight: 700;
+}
+
+.skore-polozky span {
+  color: #303b59;
+  font-weight: 800;
+}
+
+/* Farby pre jednotlivé kategórie */
+.reakcia {
+  color: #ff5757;
+  background-color: rgba(255, 87, 87, 0.08);
+}
+
+.pamet {
+  color: #ffb01f;
+  background-color: rgba(255, 176, 31, 0.08);
+}
+
+.slovna-zasoba {
+  color: #00bd91;
+  background-color: rgba(0, 189, 145, 0.08);
+}
+
+.vizuálna {
+  color: #1125d6;
+  background-color: rgba(17, 37, 214, 0.08);
+}
+
+/* Tlačidlo */
+.tlacidlo {
+  width: 100%;
+  padding: 16px;
+  margin-top: 40px;
+  border: none;
+  border-radius: 30px;
+  background-color: #303b59;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tlacidlo:hover {
+  background: linear-gradient(180deg, #7857ff 0%, #2e2be9 100%);
+}
+
+/* --- RESPONZIVITA PRE MOBIL --- */
+@media (max-width: 650px) {
+  .obal {
+    padding: 0;
+    align-items: flex-start;
+  }
+
+  .karta {
+    grid-template-columns: 1fr;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .lava-cast {
+    border-radius: 0 0 32px 32px;
+    padding: 24px 40px 40px;
+  }
+
+  .podnadpis {
+    font-size: 18px;
+  }
+
+  .kruh {
+    width: 140px;
+    height: 140px;
+    margin: 24px 0;
+  }
+
+  .velke-skore {
+    font-size: 56px;
+  }
